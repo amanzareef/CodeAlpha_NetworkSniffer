@@ -17,8 +17,16 @@ Task 1 of CodeAlpha Cyber Security Internship.
 ## How to Run
 sudo python3 sniffer.py
 
-## Screenshot
-![Sniffer Output](screenshot.png)
+## Screenshots
+
+### Sniffer output (part 1)
+![sniffer1](screenshot_sniffer1.png)
+
+### Sniffer output (part 2)
+![sniffer2](screenshot_sniffer2.png)
+
+### Ping used to generate traffic
+![ping](screenshot_ping.png)
 
 ## Author
 Aman Zareef
